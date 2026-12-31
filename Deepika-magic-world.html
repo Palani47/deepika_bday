@@ -1,0 +1,141 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Happy Birthday M. Deepika</title>
+<meta name="claude:search" content="A magic world birthday website for M. Deepika on 3 January 2027, from Fruitee. It has a magic door, floating islands, butterflies and sparkles on tap, a flipping spell book of bond quotes, photo crystal balls and a blooming wish tree.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Quicksand:wght@500;700&display=swap">
+<style>
+/* Layout: a bright storybook world; door, floating island, spell book, crystal balls, wish tree */
+:root{--sky:#bfeee8;--lav:#d9ccff;--plum:#3d1f6d;--berry:#d6337c;--sun:#ffc93c;--leaf:#2f9e77;--cream:#fffdf6;--magic:'Berkshire Swash',cursive;color-scheme:light}
+body{background:linear-gradient(var(--lav),var(--sky) 35%,#ffe3ef 70%,var(--lav));color:var(--plum);font:500 17px/1.6 'Quicksand',system-ui,sans-serif;text-align:center;overflow-x:hidden}
+section{max-width:720px;margin:auto;padding-block:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font:400 clamp(3rem,13vw,6.5rem)/1.15 var(--magic);color:var(--berry);margin:0;text-shadow:0 3px 0 #fff,0 0 30px #fff}
+h2{font:400 clamp(2rem,8vw,3rem)/1.2 var(--magic);margin:0 0 20px}
+button,.pick{font:700 1rem 'Quicksand',system-ui,sans-serif;border:0;border-radius:99px;padding:12px 24px;background:var(--plum);color:var(--cream);cursor:pointer;margin:6px}
+button:focus-visible,.pick:focus-within{outline:4px solid var(--sun);outline-offset:3px}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+#gate{position:fixed;inset:0;z-index:30;display:grid;place-content:center;justify-items:center;background:radial-gradient(circle,#7a4fc0,#2a1150);color:var(--cream);perspective:900px;transition:opacity 1s .8s}
+#door{width:200px;height:300px;border-radius:100px 100px 6px 6px;background:radial-gradient(circle,#fff,var(--sun));padding:0;margin:16px;position:relative}
+#door span{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(120deg,#d6337c,#7b2d8e);border:6px solid var(--sun);transform-origin:left;transition:transform 1.4s;display:grid;place-items:center;font-size:3rem}
+.open #door span{transform:rotateY(-110deg)}
+#gate.open{opacity:0;pointer-events:none}
+.island{width:min(420px,94vw);display:block;margin:auto;animation:float 5s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-18px)}}
+.cloud{position:absolute;width:120px;height:36px;background:#fff;border-radius:99px;opacity:.8;left:-140px;animation:drift 26s linear infinite}
+.cloud::before{content:"";position:absolute;width:60px;height:60px;border-radius:50%;background:#fff;left:30px;bottom:6px}
+@keyframes drift{to{left:100%}}
+.arrow{position:relative;height:36px;overflow:hidden}
+.arrow span{position:absolute;left:-200px;font-size:1.5rem;color:var(--berry);white-space:nowrap;animation:drift 5s linear infinite}
+.book{perspective:1200px;background:var(--plum);padding:12px;border-radius:14px}
+#page{background:var(--cream);min-height:250px;border-radius:4px 16px 16px 4px;display:grid;place-content:center;padding:28px;font:400 clamp(1.5rem,6vw,2.2rem)/1.5 var(--magic);transform-origin:left;transition:transform .5s,opacity .5s;box-shadow:inset 18px 0 24px -18px #3d1f6d}
+#page.turn{transform:rotateY(-85deg);opacity:.2}
+.orbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px}
+.orb{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff 0 6%,transparent 30%),linear-gradient(140deg,var(--a),var(--b));background-size:cover;background-position:center;box-shadow:0 0 30px var(--a),inset -14px -18px 34px rgba(40,10,80,.35);animation:float 4s ease-in-out infinite alternate}
+.orbs figure{margin:0}.orbs figure:nth-child(even) .orb{animation-delay:-2s}
+.pick{display:inline-block;font-size:.8rem;padding:5px 12px}
+.pick input{position:absolute;opacity:0;width:1px}
+#tree{width:min(380px,92vw);display:block;margin:auto;cursor:pointer}
+.bloom{animation:pop .6s;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{transform:scale(0)}70%{transform:scale(1.4)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cloud,.arrow span{left:10%}}
+</style>
+
+<canvas id="fx"></canvas>
+<div id="gate"><h2>A magic world is waiting</h2><button id="door" aria-label="Open the magic door"><span>🗝️</span></button><p>Tap the door, Deepika</p></div>
+
+<div class="cloud" style="top:60px"></div><div class="cloud" style="top:420px;animation-delay:-13s"></div>
+
+<section>
+  <p>Welcome to the magic world of</p>
+  <h1>M. Deepika</h1>
+  <h2>Happy Birthday ✨</h2>
+  <svg class="island" viewBox="0 0 400 300" aria-label="A castle on a floating island">
+    <path d="M50 200Q200 165 350 200Q300 230 270 260L235 245L205 295L170 250L130 265Q100 225 50 200Z" fill="#8a5a44"/>
+    <ellipse cx="200" cy="200" rx="152" ry="24" fill="#2f9e77"/>
+    <g fill="#fffdf6"><rect x="140" y="125" width="120" height="75"/><rect x="115" y="95" width="40" height="105"/><rect x="245" y="95" width="40" height="105"/><rect x="175" y="70" width="50" height="70"/></g>
+    <g fill="#d6337c"><path d="M108 95L135 45L162 95ZM238 95L265 45L292 95ZM168 70L200 15L232 70Z"/></g>
+    <path d="M182 200v-30a18 18 0 0 1 36 0v30Z" fill="#3d1f6d"/>
+    <g fill="#ffc93c"><circle cx="135" cy="125" r="8"/><circle cx="265" cy="125" r="8"/><circle cx="200" cy="100" r="11"/></g>
+  </svg>
+  <p id="days" style="font-weight:700"></p>
+</section>
+
+<div class="arrow"><span>➳ ✦ ✧ ➳</span></div>
+
+<section>
+  <h2>The spell book of us</h2>
+  <div class="book"><div id="page">Same childhood, same secrets, same silly laughs.</div></div>
+  <button id="next">Turn the page</button>
+</section>
+
+<div class="arrow"><span style="animation-delay:-2s">✧ ➳ ✦ ➳</span></div>
+
+<section>
+  <h2>Memory crystals</h2>
+  <div class="orbs" id="orbs"></div>
+</section>
+
+<section>
+  <h2>The wishing tree</h2>
+  <p>Tap the tree and watch your wishes bloom.</p>
+  <svg id="tree" viewBox="0 0 300 280" role="button" tabindex="0" aria-label="Make the wishing tree bloom">
+    <path d="M135 275Q150 210 140 170L90 120L105 112L145 150L145 80L160 80L158 145L205 105L218 117L165 170Q158 220 175 275Z" fill="#8a5a44"/>
+    <g fill="#2f9e77" opacity=".85"><circle cx="90" cy="100" r="55"/><circle cx="150" cy="65" r="62"/><circle cx="215" cy="100" r="55"/></g>
+    <g id="flowers"></g>
+  </svg>
+  <p id="wish" aria-live="polite" style="font:400 1.6rem var(--magic)"></p>
+</section>
+
+<section>
+  <h2>Keep shining, Deepika</h2>
+  <p>May your year be full of little miracles, big smiles and dreams that come true.</p>
+  <h1 style="font-size:2.4rem">With love, Fruitee 💜</h1>
+</section>
+
+<script>
+const $=id=>document.getElementById(id),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=$('fx'),g=cv.getContext('2d');let P=[],W,H,ac;
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}size();addEventListener('resize',size);
+const C=['#d6337c','#ffc93c','#7b4fd0','#17a398','#ff7a59'];
+function burst(x,y,n=26){if(calm)n=6;for(let i=0;i<n;i++){const a=Math.random()*7,v=1+Math.random()*6;
+  P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1,l:1,c:C[i%5],r:4+Math.random()*7,p:Math.random()*7,fly:i%4==0})}}
+function trail(x,y){P.push({x,y,vx:0,vy:.5,l:.5,c:C[1],r:4,p:0})}
+function draw(t){g.clearRect(0,0,W,H);P=P.filter(p=>(p.l-=p.fly?.006:.018)>0);
+  for(const p of P){p.x+=p.vx;p.y+=p.vy;p.vx*=.96;p.vy*=.96;if(p.fly){p.y-=1.4;p.x+=Math.sin(t/200+p.p)*1.5}
+    g.save();g.globalAlpha=Math.min(1,p.l*1.5);g.translate(p.x,p.y);g.fillStyle=p.c;g.beginPath();
+    if(p.fly){const w=Math.abs(Math.sin(t/90+p.p))*.8+.2,r=p.r*1.2;
+      for(const d of [-1,1]){g.ellipse(d*r*w,-r/3,r*w,r*.8,d*.4,0,7);g.ellipse(d*r*.7*w,r*.6,r*.7*w,r*.5,-d*.4,0,7)}}
+    else{const r=p.r;g.moveTo(0,-r);g.quadraticCurveTo(0,0,r,0);g.quadraticCurveTo(0,0,0,r);g.quadraticCurveTo(0,0,-r,0);g.quadraticCurveTo(0,0,0,-r)}
+    g.fill();g.restore()}
+  requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+function chime(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+  [784,988,1175,1568].forEach((f,i)=>{const t=ac.currentTime+i*.08,o=ac.createOscillator(),v=ac.createGain();o.frequency.value=f;
+    v.gain.setValueAtTime(.07,t);v.gain.exponentialRampToValueAtTime(.001,t+.6);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+.6)})}catch(e){}}
+addEventListener('pointerdown',e=>{burst(e.clientX,e.clientY);chime()});
+if(!calm)addEventListener('pointermove',e=>trail(e.clientX,e.clientY));
+document.body.style.overflow='hidden';
+$('door').onclick=()=>{$('gate').classList.add('open');document.body.style.overflow='';chime();
+  for(let i=0;i<8;i++)setTimeout(()=>burst(Math.random()*W,Math.random()*H,40),600+i*180);
+  setTimeout(()=>$('gate').hidden=true,2000)};
+const left=Math.ceil((new Date('2027-01-03T00:00:00+05:30')-Date.now())/864e5);
+$('days').textContent=left>1?left+' sleeps until your magic day, 3 January':left==1?'Just 1 sleep until your magic day!':'3 January 2027, your magic day 🎂';
+const Q=['Same childhood, same secrets, same silly laughs.','We fight, we tease, we never let go.','Your smile is my favourite magic.','Some bonds need no words. Ours needs only one look.','You make ordinary days feel like stories.','Near or far, I am always on your side.','Growing up was fun because it was with you.'];
+let q=0;
+$('next').onclick=()=>{$('page').classList.add('turn');setTimeout(()=>{q=(q+1)%Q.length;$('page').textContent=Q[q];$('page').classList.remove('turn')},500)};
+// crystals: put an image address in the last slot to keep a photo for every viewer
+[['Tiny us','#ff8fc7','#7b4fd0',''],['Silly us','#ffc93c','#ff7a59',''],['Festive us','#4fd8c4','#2f6fd0',''],['Forever us','#b79bff','#d6337c','']].forEach(([t,a,b,src])=>{
+  const el=document.createElement('figure');
+  el.innerHTML=`<div class="orb" style="--a:${a};--b:${b}"></div><figcaption>${t}</figcaption><label class="pick">Preview a photo<input type="file" accept="image/*"></label>`;
+  const o=el.querySelector('.orb');if(src)o.style.backgroundImage=`url("${src}")`;
+  el.querySelector('input').onchange=e=>{const x=e.target.files[0];if(x)o.style.backgroundImage=`url("${URL.createObjectURL(x)}")`};
+  $('orbs').appendChild(el)});
+const W_=['May you always be happy 🌸','May your dreams fly high 🦋','May good health stay with you 🍀','May you never stop laughing 🌈'];let w=0;
+function bloom(){for(let i=0;i<9;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+  c.setAttribute('cx',60+Math.random()*180);c.setAttribute('cy',35+Math.random()*100);c.setAttribute('r',5+Math.random()*5);
+  c.setAttribute('fill',['#ff8fc7','#ffc93c','#fffdf6'][i%3]);c.classList.add('bloom');$('flowers').appendChild(c)}
+  $('wish').textContent=W_[w++%4]}
+$('tree').onclick=bloom;$('tree').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();bloom()}};
+</script>
